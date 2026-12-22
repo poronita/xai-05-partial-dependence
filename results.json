@@ -1,0 +1,77 @@
+[
+  {
+    "s1": -0.0896,
+    "mean_prediction": 156.1057,
+    "plausible_share": 0.1833
+  },
+  {
+    "s1": -0.0607,
+    "mean_prediction": 155.6438,
+    "plausible_share": 0.4548
+  },
+  {
+    "s1": -0.0456,
+    "mean_prediction": 154.9324,
+    "plausible_share": 0.5204
+  },
+  {
+    "s1": -0.0373,
+    "mean_prediction": 152.8994,
+    "plausible_share": 0.5656
+  },
+  {
+    "s1": -0.028,
+    "mean_prediction": 152.2522,
+    "plausible_share": 0.6448
+  },
+  {
+    "s1": -0.0167,
+    "mean_prediction": 151.5363,
+    "plausible_share": 0.6516
+  },
+  {
+    "s1": -0.0095,
+    "mean_prediction": 151.6692,
+    "plausible_share": 0.6674
+  },
+  {
+    "s1": -0.0043,
+    "mean_prediction": 152.6213,
+    "plausible_share": 0.6448
+  },
+  {
+    "s1": 0.0026,
+    "mean_prediction": 152.5401,
+    "plausible_share": 0.681
+  },
+  {
+    "s1": 0.0122,
+    "mean_prediction": 152.6207,
+    "plausible_share": 0.69
+  },
+  {
+    "s1": 0.0218,
+    "mean_prediction": 152.7812,
+    "plausible_share": 0.7127
+  },
+  {
+    "s1": 0.0342,
+    "mean_prediction": 152.4684,
+    "plausible_share": 0.6878
+  },
+  {
+    "s1": 0.0466,
+    "mean_prediction": 152.1333,
+    "plausible_share": 0.6176
+  },
+  {
+    "s1": 0.0645,
+    "mean_prediction": 150.4519,
+    "plausible_share": 0.5045
+  },
+  {
+    "s1": 0.1116,
+    "mean_prediction": 149.6636,
+    "plausible_share": 0.2376
+  }
+]
